@@ -1,153 +1,153 @@
-<h1 align="center">Interactive Kanban Board</h1>
+<h1 align="center">Tablero Kanban Interactivo</h1>
 
 <p align="center">
-  An interactive Kanban board built with <strong>HTML5, CSS3, and Vanilla JavaScript</strong> to manage tasks through a visual workflow.
+  Un tablero Kanban interactivo desarrollado con <strong>HTML5, CSS3 y JavaScript puro</strong> para gestionar tareas mediante un flujo de trabajo visual.
 </p>
 
 <p align="center">
-  This project demonstrates DOM manipulation, drag and drop interactions, task validation, filtering, and data persistence using LocalStorage.
+  Este proyecto demuestra la manipulación del DOM, las interacciones de arrastrar y soltar, la validación de tareas, el filtrado y la persistencia de datos mediante LocalStorage.
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Language-JavaScript-f7df1e?logo=javascript&logoColor=black" alt="Language JavaScript" />
-  <img src="https://img.shields.io/badge/Frontend-HTML5%20%7C%20CSS3-e34f26?logo=html5&logoColor=white" alt="Frontend HTML5 and CSS3" />
-  <img src="https://img.shields.io/badge/Storage-LocalStorage-6c9?logo=googlechrome&logoColor=white" alt="Storage LocalStorage" />
-  <img src="https://img.shields.io/badge/Content-Kanban%20Board-6f42c1" alt="Content Kanban Board" />
+  <img src="https://img.shields.io/badge/Language-JavaScript-f7df1e?logo=javascript&logoColor=black" alt="Lenguaje JavaScript" />
+  <img src="https://img.shields.io/badge/Frontend-HTML5%20%7C%20CSS3-e34f26?logo=html5&logoColor=white" alt="Frontend HTML5 y CSS3" />
+  <img src="https://img.shields.io/badge/Storage-LocalStorage-6c9?logo=googlechrome&logoColor=white" alt="Almacenamiento LocalStorage" />
+  <img src="https://img.shields.io/badge/Content-Kanban%20Board-6f42c1" alt="Contenido Tablero Kanban" />
 </p>
 
 ---
 
-## General Description
+## Descripción general
 
-The Interactive Kanban Board allows task management through three workflow states:
+El Tablero Kanban Interactivo permite gestionar tareas mediante tres estados de flujo de trabajo:
 
-- **To Do** – pending tasks.
-- **In Progress** – tasks currently being worked on.
-- **Done** – completed tasks.
+- **Por hacer** – tareas pendientes.
+- **En progreso** – tareas en las que se está trabajando actualmente.
+- **Hecho** – tareas completadas.
 
-Each ticket includes:
-- Title
-- Priority (High, Medium, Low)
-- Unique identifier
+Cada tarjeta incluye:
+- Título
+- Prioridad (Alta, Media, Baja)
+- Identificador único
 
-The board also includes validations and restrictions to simulate a real-world workflow environment.
-
----
-
-## Main Features
-
-### Ticket Creation
-- Users can create tickets from the top form.
-- A title is required before creating a ticket.
-- New tickets are always added to the **To Do** column.
-
-### Priorities
-Each ticket has a visual priority indicator:
-- 🔴 High
-- 🟡 Medium
-- 🟢 Low
-
-### Drag & Drop
-- Tickets can be dragged between columns.
-- Implemented restrictions:
-  - Tickets cannot move directly from **To Do → Done**.
-  - Tickets cannot move back from **Done → To Do**.
-  - The **In Progress** column has a maximum limit of **5 tickets** to avoid task overload and encourage task completion.
-
-### Priority Filter
-- Allows users to display tickets based on their priority.
-- It only changes visibility and does not remove data.
-
-### Automatic Counters
-Each column dynamically displays the number of tickets it contains.
-
-### LocalStorage Persistence
-- Uses **LocalStorage** to:
-  - Save all tickets.
-  - Preserve their current state and column.
-  - Keep the ticket counter persistent.
-  - Automatically restore data after page reload.
-
-### Board Reset
-- Includes a **“Clear Board”** button with validations:
-  - If the board is empty, a warning message is displayed.
-  - If tickets exist, a custom confirmation dialog appears.
-- Safely clears both the board and LocalStorage data.
-
-### Dark Mode
-- Toggleable through a custom switch button.
-- User preference is saved in **LocalStorage**.
-- The selected mode remains active after reloading the page.
-- Implemented without duplicating styles or breaking the original layout.  
-
-### Custom Messages
-- Visual warning messages with *fade in / fade out* animations.
-- Custom confirmation dialogs instead of the browser’s default `confirm()`.
-- Improved user experience (UX).
+El tablero también incluye validaciones y restricciones para simular un entorno de flujo de trabajo del mundo real.
 
 ---
 
-## Kanban Workflow
-1. The user creates a ticket in **To Do**.
-2. The ticket moves to **In Progress** once work begins.
-3. Only then can it move to **Done**.
-4. The system prevents invalid workflow transitions.
+## Características principales
 
-This workflow simulates real agile methodology practices.
+### Creación de tarjetas
+- Los usuarios pueden crear tarjetas desde el formulario superior.
+- Se requiere un título antes de crear una tarjeta.
+- Las nuevas tarjetas siempre se agregan a la columna **Por hacer**.
+
+### Prioridades
+Cada tarjeta tiene un indicador visual de prioridad:
+- 🔴 Alta
+- 🟡 Media
+- 🟢 Baja
+
+### Arrastrar y soltar
+- Las tarjetas se pueden arrastrar entre columnas.
+- Restricciones implementadas:
+  - Las tarjetas no pueden moverse directamente de **Por hacer → Hecho**.
+  - Las tarjetas no pueden regresar de **Hecho → Por hacer**.
+  - La columna **En progreso** tiene un límite máximo de **5 tarjetas** para evitar la sobrecarga de tareas y fomentar su finalización.
+
+### Filtro de prioridad
+- Permite a los usuarios mostrar tarjetas según su prioridad.
+- Solo cambia la visibilidad y no elimina datos.
+
+### Contadores automáticos
+Cada columna muestra dinámicamente la cantidad de tarjetas que contiene.
+
+### Persistencia con LocalStorage
+- Utiliza **LocalStorage** para:
+  - Guardar todas las tarjetas.
+  - Conservar su estado y columna actuales.
+  - Mantener persistente el contador de tarjetas.
+  - Restaurar automáticamente los datos después de recargar la página.
+
+### Restablecimiento del tablero
+- Incluye un botón **«Limpiar tablero»** con validaciones:
+  - Si el tablero está vacío, se muestra un mensaje de advertencia.
+  - Si existen tarjetas, aparece un cuadro de diálogo de confirmación personalizado.
+- Borra de forma segura tanto el tablero como los datos de LocalStorage.
+
+### Modo oscuro
+- Se puede alternar mediante un botón de interruptor personalizado.
+- La preferencia del usuario se guarda en **LocalStorage**.
+- El modo seleccionado permanece activo después de recargar la página.
+- Se implementa sin duplicar estilos ni alterar el diseño original.
+
+### Mensajes personalizados
+- Mensajes visuales de advertencia con animaciones de *aparición gradual / desaparición gradual*.
+- Cuadros de diálogo de confirmación personalizados en lugar del `confirm()` predeterminado del navegador.
+- Experiencia de usuario (UX) mejorada.
 
 ---
 
-## Technologies Used
+## Flujo de trabajo Kanban
+1. El usuario crea una tarjeta en **Por hacer**.
+2. La tarjeta pasa a **En progreso** una vez que comienza el trabajo.
+3. Solo entonces puede pasar a **Hecho**.
+4. El sistema impide las transiciones no válidas del flujo de trabajo.
+
+Este flujo de trabajo simula las prácticas reales de la metodología ágil.
+
+---
+
+## Tecnologías utilizadas
 - **HTML5**
-   -Semantic structure of the board.
+   - Estructura semántica del tablero.
 - **CSS3**
-  - Visual design, states, animations, messages, and Dark Mode.
+  - Diseño visual, estados, animaciones, mensajes y modo oscuro.
 - **JavaScript (Vanilla)**
-  - DOM manipulation.
-  - Drag & Drop functionality.
-  - Business logic validations.
+  - Manipulación del DOM.
+  - Funcionalidad de arrastrar y soltar.
+  - Validaciones de la lógica de negocio.
 - **LocalStorage**
-  - Data persistence.
+  - Persistencia de datos.
 
 ---
 
-## Project Structure
+## Estructura del proyecto
 
 ```
 /interactive-kanban-board
 │
-├── assets/        # Icons and resources
-├── index.html     # Main structure
-├── styles.css     # Board styling
-├── main.js        # Kanban logic
-├── README.md      # Project documentation
-└── LICENSE        # Legal usage rules
+├── assets/        # Iconos y recursos
+├── index.html     # Estructura principal
+├── styles.css     # Estilos del tablero
+├── main.js        # Lógica Kanban
+├── README.md      # Documentación del proyecto
+└── LICENSE        # Reglas de uso legal
 ```
 ---
 
-## Example Tickets
-- "Implement JWT login"
-- "Fix registration form bug"
-- "Design user profile view"
-- "Optimize database queries"
-- "Add form validations"
+## Ejemplos de tarjetas
+- "Implementar inicio de sesión con JWT"
+- "Corregir error del formulario de registro"
+- "Diseñar vista del perfil de usuario"
+- "Optimizar consultas a la base de datos"
+- "Agregar validaciones al formulario"
 
 ---
 
-## Project Purpose
-This project was created for:
-- Practicing Vanilla JavaScript
-- Demonstrating business logic implementation
-- Building a professional portfolio
-- Simulating a real-world workflow environment
+## Propósito del proyecto
+Este proyecto fue creado para:
+- Practicar JavaScript puro
+- Demostrar la implementación de la lógica de negocio
+- Crear un portafolio profesional
+- Simular un entorno de flujo de trabajo del mundo real
 ---
 
-## Preview
+## Vista previa
 <div align="center">
-  <img src="assets/board-kanban.png" width="600" alt="Tablero Kanban Intercativo"/>
+  <img src="assets/board-kanban.png" width="600" alt="Tablero Kanban Interactivo"/>
 </div>
 
 ---
 
-## Author
-*Developed by Byron Jorge Ortega Cuenca*
+## Autor
+*Desarrollado por Byron Jorge Ortega Cuenca*
