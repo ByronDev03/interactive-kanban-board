@@ -1,9 +1,19 @@
 <h1 align="center">Interactive Kanban Board</h1>
 
-An interactive board based on the *Kanban* agile methodology, fully developed with **HTML, CSS, and Vanilla JavaScript**.
-It allows users to manage tasks visually and dynamically while demonstrating DOM manipulation, event handling, business logic, and data persistence using **LocalStorage**.
+<p align="center">
+  An interactive Kanban board built with <strong>HTML5, CSS3, and Vanilla JavaScript</strong> to manage tasks through a visual workflow.
+</p>
 
-This project was designed to showcase frontend development skills without relying on frameworks or external libraries.
+<p align="center">
+  This project demonstrates DOM manipulation, drag and drop interactions, task validation, filtering, and data persistence using LocalStorage.
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Language-JavaScript-f7df1e?logo=javascript&logoColor=black" alt="Language JavaScript" />
+  <img src="https://img.shields.io/badge/Frontend-HTML5%20%7C%20CSS3-e34f26?logo=html5&logoColor=white" alt="Frontend HTML5 and CSS3" />
+  <img src="https://img.shields.io/badge/Storage-LocalStorage-6c9?logo=googlechrome&logoColor=white" alt="Storage LocalStorage" />
+  <img src="https://img.shields.io/badge/Content-Kanban%20Board-6f42c1" alt="Content Kanban Board" />
+</p>
 
 ---
 
