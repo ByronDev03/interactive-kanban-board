@@ -9,10 +9,10 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Language-JavaScript-f7df1e?logo=javascript&logoColor=black" alt="Lenguaje JavaScript" />
-  <img src="https://img.shields.io/badge/Frontend-HTML5%20%7C%20CSS3-e34f26?logo=html5&logoColor=white" alt="Frontend HTML5 y CSS3" />
-  <img src="https://img.shields.io/badge/Storage-LocalStorage-6c9?logo=googlechrome&logoColor=white" alt="Almacenamiento LocalStorage" />
-  <img src="https://img.shields.io/badge/Content-Kanban%20Board-6f42c1" alt="Contenido Tablero Kanban" />
+  <img src="https://img.shields.io/badge/Lenguaje-JavaScript-f7df1e?logo=javascript&logoColor=black" alt="Lenguaje JavaScript" />
+  <img src="https://img.shields.io/badge/Interfaz-HTML5%20%7C%20CSS3-e34f26?logo=html5&logoColor=white" alt="Interfaz HTML5 y CSS3" />
+  <img src="https://img.shields.io/badge/Almacenamiento-LocalStorage-6c9?logo=googlechrome&logoColor=white" alt="Almacenamiento LocalStorage" />
+  <img src="https://img.shields.io/badge/Contenido-Tablero%20Kanban-6f42c1" alt="Contenido Tablero Kanban" />
 </p>
 
 ---
@@ -102,7 +102,7 @@ Este flujo de trabajo simula las prácticas reales de la metodología ágil.
    - Estructura semántica del tablero.
 - **CSS3**
   - Diseño visual, estados, animaciones, mensajes y modo oscuro.
-- **JavaScript (Vanilla)**
+- **JavaScript (puro)**
   - Manipulación del DOM.
   - Funcionalidad de arrastrar y soltar.
   - Validaciones de la lógica de negocio.
