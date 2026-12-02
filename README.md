@@ -101,19 +101,6 @@ Este flujo de trabajo simula las prácticas reales de la metodología ágil.
 - **LocalStorage**
   - Persistencia de datos.
 
-## Estructura del proyecto
-
-```
-/interactive-kanban-board
-│
-├── assets/        # Iconos y recursos
-├── index.html     # Estructura principal
-├── styles.css     # Estilos del tablero
-├── main.js        # Lógica Kanban
-├── README.md      # Documentación del proyecto
-└── LICENSE        # Reglas de uso legal
-```
-
 ## Ejemplos de tarjetas
 - "Implementar inicio de sesión con JWT"
 - "Corregir error del formulario de registro"
@@ -132,6 +119,37 @@ Este proyecto fue creado para:
 <div align="center">
   <img src="assets/board-kanban.png" width="600" alt="Tablero Kanban Interactivo"/>
 </div>
+
+## Estructura del proyecto
+```bash
+/interactive-kanban-board
+│
+├── assets/        # Iconos y recursos
+├── index.html     # Estructura principal
+├── styles.css     # Estilos del tablero
+├── main.js        # Lógica Kanban
+├── README.md      # Documentación del proyecto
+└── LICENSE        # Reglas de uso legal
+```
+
+## Para comenzar
+
+Clona el repositorio:
+
+```bash
+git clone https://github.com/ByronDev03/interactive-kanban-board.git
+```
+
+Abre la carpeta del proyecto:
+
+```bash
+cd interactive-kanban-board
+```
+
+Luego, simplemente abre `index.html` en tu navegador.
+
+## Licencia
+Este proyecto es de código abierto y está disponible bajo la Licencia MIT.
 
 ## Autor
 *Desarrollado por Byron Jorge Ortega Cuenca*
