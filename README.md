@@ -15,10 +15,7 @@
   <img src="https://img.shields.io/badge/Contenido-Tablero%20Kanban-6f42c1" alt="Contenido Tablero Kanban" />
 </p>
 
----
-
 ## Descripción general
-
 El Tablero Kanban Interactivo permite gestionar tareas mediante tres estados de flujo de trabajo:
 
 - **Por hacer** – tareas pendientes.
@@ -31,8 +28,6 @@ Cada tarjeta incluye:
 - Identificador único
 
 El tablero también incluye validaciones y restricciones para simular un entorno de flujo de trabajo del mundo real.
-
----
 
 ## Características principales
 
@@ -85,8 +80,6 @@ Cada columna muestra dinámicamente la cantidad de tarjetas que contiene.
 - Cuadros de diálogo de confirmación personalizados en lugar del `confirm()` predeterminado del navegador.
 - Experiencia de usuario (UX) mejorada.
 
----
-
 ## Flujo de trabajo Kanban
 1. El usuario crea una tarjeta en **Por hacer**.
 2. La tarjeta pasa a **En progreso** una vez que comienza el trabajo.
@@ -94,8 +87,6 @@ Cada columna muestra dinámicamente la cantidad de tarjetas que contiene.
 4. El sistema impide las transiciones no válidas del flujo de trabajo.
 
 Este flujo de trabajo simula las prácticas reales de la metodología ágil.
-
----
 
 ## Tecnologías utilizadas
 - **HTML5**
@@ -109,8 +100,6 @@ Este flujo de trabajo simula las prácticas reales de la metodología ágil.
 - **LocalStorage**
   - Persistencia de datos.
 
----
-
 ## Estructura del proyecto
 
 ```
@@ -123,7 +112,6 @@ Este flujo de trabajo simula las prácticas reales de la metodología ágil.
 ├── README.md      # Documentación del proyecto
 └── LICENSE        # Reglas de uso legal
 ```
----
 
 ## Ejemplos de tarjetas
 - "Implementar inicio de sesión con JWT"
@@ -132,22 +120,17 @@ Este flujo de trabajo simula las prácticas reales de la metodología ágil.
 - "Optimizar consultas a la base de datos"
 - "Agregar validaciones al formulario"
 
----
-
 ## Propósito del proyecto
 Este proyecto fue creado para:
 - Practicar JavaScript puro
 - Demostrar la implementación de la lógica de negocio
 - Crear un portafolio profesional
 - Simular un entorno de flujo de trabajo del mundo real
----
 
 ## Vista previa
 <div align="center">
   <img src="assets/board-kanban.png" width="600" alt="Tablero Kanban Interactivo"/>
 </div>
-
----
 
 ## Autor
 *Desarrollado por Byron Jorge Ortega Cuenca*
