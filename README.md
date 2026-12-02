@@ -13,6 +13,7 @@
   <img src="https://img.shields.io/badge/Interfaz-HTML5%20%7C%20CSS3-e34f26?logo=html5&logoColor=white" alt="Interfaz HTML5 y CSS3" />
   <img src="https://img.shields.io/badge/Almacenamiento-LocalStorage-6c9?logo=googlechrome&logoColor=white" alt="Almacenamiento LocalStorage" />
   <img src="https://img.shields.io/badge/Contenido-Tablero%20Kanban-6f42c1" alt="Contenido Tablero Kanban" />
+  <img src="https://img.shields.io/badge/Despliegue-Vercel-000000?logo=vercel&logoColor=white" alt="Despliegue en Vercel" />
 </p>
 
 ## Descripción general
