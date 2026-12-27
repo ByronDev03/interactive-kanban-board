@@ -1,15 +1,18 @@
-
 import express from 'express';
 import helmet from 'helmet';
 import cors from 'cors';
+
 import { env } from './config/env.js';
+import apiRoutes from './routes/index.js';
+
+import notFoundMiddleware from './middlewares/not-found.middleware.js';
+import errorMiddleware from './middlewares/error.middleware.js';
 
 const app = express();
 
 // Security middlewares
 app.use(helmet());
 
-// CORS configuration
 app.use(
   cors({
     origin: env.clientUrl,
@@ -20,12 +23,11 @@ app.use(
 // Global middlewares
 app.use(express.json());
 
-// Health check
-app.get('/api/health', (req, res) => {
-  res.status(200).json({
-    success: true,
-    message: 'Backend is running successfully',
-  });
-});
+// API routes
+app.use('/api', apiRoutes);
+
+// Error handling
+app.use(notFoundMiddleware);
+app.use(errorMiddleware);
 
 export default app;
