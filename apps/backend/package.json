@@ -6,7 +6,9 @@
   "main": "src/server.js",
   "scripts": {
     "dev": "node --watch src/server.js",
-    "start": "node src/server.js"
+    "start": "node src/server.js",
+    "migration:generate": "typeorm migration:generate src/database/migrations/InitialSchema -d src/database/data-source.js --outputJs --esm",
+    "migration:run": "typeorm migration:run -d src/database/data-source.js"
   },
   "dependencies": {
     "cors": "^2.8.6",

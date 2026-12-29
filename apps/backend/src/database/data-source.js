@@ -1,6 +1,8 @@
 
 import { DataSource } from 'typeorm';
 import { env } from '../config/env.js';
+import { User } from './entities/user.entity.js';
+import { Task } from './entities/task.entity.js';
 
 export const AppDataSource = new DataSource({
   type: 'mysql',
@@ -14,6 +16,7 @@ export const AppDataSource = new DataSource({
   synchronize: false,
   logging: false,
 
-  entities: [],
-  migrations: [],
+  entities: [User, Task],
+  migrations: ['src/database/migrations/*.js'],
+  migrationsTableName: 'typeorm_migrations',
 });
