@@ -3,6 +3,8 @@ import helmet from 'helmet';
 import cors from 'cors';
 
 import { env } from './config/env.js';
+import { sessionMiddleware } from './config/session.js';
+
 import apiRoutes from './routes/index.js';
 
 import notFoundMiddleware from './middlewares/not-found.middleware.js';
@@ -22,6 +24,9 @@ app.use(
 
 // Global middlewares
 app.use(express.json());
+
+// Session middleware
+app.use(sessionMiddleware);
 
 // API routes
 app.use('/api', apiRoutes);
